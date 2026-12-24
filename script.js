@@ -97,3 +97,16 @@ async function loadGitHub() {
   }
 }
 loadGitHub();
+
+
+// Subtle steering response for the hero car; motion is disabled for reduced-motion users.
+const carScene = document.querySelector('.car-scene');
+if (carScene && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  window.addEventListener('pointermove', (event) => {
+    if (window.innerWidth <= 640) return;
+    const x = (event.clientX / window.innerWidth - .5) * 5;
+    const y = (event.clientY / window.innerHeight - .5) * 4;
+    carScene.style.setProperty('--steer-x', `${x}deg`);
+    carScene.style.setProperty('--steer-y', `${y}deg`);
+  }, { passive: true });
+}
