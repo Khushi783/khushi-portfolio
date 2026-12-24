@@ -128,3 +128,25 @@ body{background:radial-gradient(ellipse at 78% 38%,#062334 0,transparent 43%),#0
 
 /* Keep holographic wheels stationary */
 .car-wheel{animation:none!important;rotate:0deg!important}
+
+
+/* Full 360-degree holographic car revolution */
+.hero-car.wireframe-car{
+  animation:luxuryCarRevolution 18s linear infinite!important;
+  transform-origin:50% 58%;
+  transform-style:preserve-3d;
+  backface-visibility:visible;
+}
+@keyframes luxuryCarRevolution{
+  0%{transform:perspective(900px) rotateY(0deg) rotateX(2deg) scale(1)}
+  25%{transform:perspective(900px) rotateY(90deg) rotateX(1deg) scale(.96)}
+  50%{transform:perspective(900px) rotateY(180deg) rotateX(-1deg) scale(1)}
+  75%{transform:perspective(900px) rotateY(270deg) rotateX(1deg) scale(.96)}
+  100%{transform:perspective(900px) rotateY(360deg) rotateX(2deg) scale(1)}
+}
+@media(max-width:640px){
+  .hero-car.wireframe-car{animation:luxuryCarRevolution 22s linear infinite!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-car.wireframe-car{animation:none!important;transform:none!important}
+}
