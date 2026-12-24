@@ -73,3 +73,28 @@ body{background:radial-gradient(ellipse at 78% 38%,#062334 0,transparent 43%),#0
 @media(max-width:900px){.car-scene{right:-16%;width:68vw;opacity:.88}.hero-content{width:70%}.project-grid{gap:14px}}
 @media(max-width:640px){.car-scene{width:120vw;height:360px;right:-44%;top:63%;opacity:.66}.car-track{top:35%}.hero-content{width:100%}.hero-title{font-size:clamp(55px,13vw,82px)}.availability{max-width:300px}.car-spec{right:12%;bottom:21%}.car-spec b{font-size:30px}.hud-top{right:16%;top:10%}.hud-bottom{font-size:6px;left:8%;right:8%;bottom:10%}.project-grid{grid-template-columns:1fr}.mini-project-art{height:190px}.project-footnote{margin-top:8px}}
 @media(prefers-reduced-motion:reduce){.car-track,.hero-car,.car-wheel,.road-grid i,.car-scene-glow,.speed-lines{animation:none!important}}
+
+
+/* Holographic wireframe car treatment inspired by the supplied Adobe Stock reference */
+.car-scene{right:-1%;width:min(64vw,850px);height:560px;perspective:1100px}
+.car-scene-glow{inset:8% 0 8%;background:radial-gradient(ellipse,#00dfff22 0,transparent 66%);filter:blur(30px)}
+.car-track{top:29%;height:300px;animation:wireCarDrift 10s ease-in-out infinite}
+.hero-car.wireframe-car{overflow:visible;filter:drop-shadow(0 0 5px #00dfff) drop-shadow(0 0 20px #00bfff77);animation:holoCarRotate 12s ease-in-out infinite}
+.wireframe-car defs{display:none}
+.wireframe-car>ellipse{fill:none;stroke:#39eaff;stroke-width:1.5;opacity:.35}
+.wireframe-car>path{fill:transparent!important;stroke:#46eaff!important;stroke-width:1.8!important;opacity:.8}
+.wireframe-car>g:not(.wire-mesh){opacity:.72}
+.wireframe-car>g:not(.wire-mesh) circle{fill:transparent!important;stroke:#43eaff!important;stroke-width:2.2!important}
+.wireframe-car>g:not(.wire-mesh) path{stroke:#66f3ff!important;stroke-width:2.2!important}
+.wire-mesh{stroke-dasharray:3 3;animation:meshPulse 3s ease-in-out infinite alternate}
+.wire-mesh path{vector-effect:non-scaling-stroke}
+.car-spec b{font-size:38px}
+.car-hud{color:#8cefff;text-shadow:0 0 10px #00cfff55}
+.road-grid{opacity:.5;bottom:2%;transform:perspective(180px) rotateX(66deg)}
+.speed-lines{opacity:.45;filter:drop-shadow(0 0 7px #00dfff)}
+@keyframes holoCarRotate{0%,100%{transform:rotateY(-13deg) rotateX(4deg) translateY(0) scale(.98)}50%{transform:rotateY(13deg) rotateX(-2deg) translateY(-8px) scale(1.02)}}
+@keyframes wireCarDrift{0%,100%{transform:translateX(1%) translateY(3px)}50%{transform:translateX(-2%) translateY(-5px)}}
+@keyframes meshPulse{from{opacity:.48;stroke-width:.8}to{opacity:1;stroke-width:1.5}}
+@media(max-width:900px){.car-scene{right:-18%;width:72vw}.car-track{top:34%}}
+@media(max-width:640px){.car-scene{width:128vw;height:380px;right:-48%;top:63%;opacity:.76}.car-track{top:34%;height:230px}.hero-car.wireframe-car{animation:holoCarRotate 14s ease-in-out infinite}.car-spec{bottom:19%}}
+@media(prefers-reduced-motion:reduce){.hero-car.wireframe-car,.wire-mesh,.car-track{animation:none!important}}
