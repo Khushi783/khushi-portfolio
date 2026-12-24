@@ -124,3 +124,7 @@ body{background:radial-gradient(ellipse at 78% 38%,#062334 0,transparent 43%),#0
 @media(prefers-reduced-motion:reduce){
   .car-track,.hero-car.wireframe-car{animation:none!important}
 }
+
+
+/* Keep holographic wheels stationary */
+.car-wheel{animation:none!important;rotate:0deg!important}
