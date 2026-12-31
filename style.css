@@ -150,3 +150,101 @@ body{background:radial-gradient(ellipse at 78% 38%,#062334 0,transparent 43%),#0
 @media(prefers-reduced-motion:reduce){
   .hero-car.wireframe-car{animation:none!important;transform:none!important}
 }
+
+
+/* MINIMAL NEBULA + HOLOGRAPHIC CAR — 2026 refresh */
+:root{
+  --bg:#050510;--panel:#0b0b1c;--line:rgba(155,135,255,.18);
+  --white:#f2f0ff;--muted:#aaa7c4;--lime:#c7b5ff;--mint:#7d8cff;
+}
+html{background:#050510}
+body{
+  background:
+    radial-gradient(ellipse at 78% 28%,rgba(105,75,220,.19),transparent 34%),
+    radial-gradient(ellipse at 20% 68%,rgba(37,95,190,.15),transparent 36%),
+    radial-gradient(ellipse at 52% 100%,rgba(83,42,150,.13),transparent 42%),
+    #050510;
+}
+#universe{opacity:.9}
+.pointer-aura{background:radial-gradient(circle,rgba(143,119,255,.13),rgba(65,105,255,.05) 35%,transparent 70%)}
+.scroll-progress{background:linear-gradient(90deg,#7e8dff,#c49aff,#72d9ff)}
+.site-header{background:rgba(5,5,16,.78);border-bottom-color:rgba(174,158,255,.13)}
+.wordmark-symbol span,.hero-overline,.explore-button b,.hero-footer b,
+.underlined-link span,.project-number,.project-arrow,.tool-row>span,
+.contact-section>.micro-label{color:#a99aff}
+.navigation a:hover,.header-link:hover{color:#b8a8ff}
+.header-link{border-color:rgba(166,151,255,.2)}
+.hero{isolation:isolate;background:radial-gradient(ellipse at 76% 48%,rgba(84,75,190,.13),transparent 42%)}
+.hero-grid{opacity:.24;background-image:linear-gradient(rgba(174,164,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(174,164,255,.045) 1px,transparent 1px)}
+.availability{color:#b6b1d4}
+.pulse{background:#a99aff;box-shadow:0 0 0 5px #a99aff1c}
+.hero-title{text-shadow:0 0 48px rgba(135,112,255,.13)}
+.hero-title em,.section-title i,.about-heading h2 i,.github-copy h2 i,.contact-title i{color:#b9a8ff}
+.explore-button{border-color:rgba(174,158,255,.45)}
+.car-scene{
+  right:-1%;top:51%;width:min(62vw,790px);height:530px;
+  filter:saturate(.88);
+}
+.car-scene-glow{
+  inset:8% 0 4%;
+  background:radial-gradient(ellipse,rgba(110,92,255,.23) 0,rgba(55,112,230,.12) 34%,transparent 70%);
+  filter:blur(34px);animation:nebulaPulse 5.5s ease-in-out infinite;
+}
+.car-track{top:30%;height:285px;animation:nebulaDrift 8s ease-in-out infinite}
+.hero-car.wireframe-car{
+  filter:drop-shadow(0 0 5px #9b91ff) drop-shadow(0 0 18px #626bff88) drop-shadow(0 0 34px #4b9dff44);
+  animation:nebulaCarTurn 20s ease-in-out infinite!important;
+}
+.wireframe-car>ellipse{stroke:#a8a0ff;opacity:.48}
+.wireframe-car>path{stroke:#9bafff!important;opacity:.8}
+.wireframe-car>g:not(.wire-mesh) circle{stroke:#a5aaff!important}
+.wireframe-car>g:not(.wire-mesh) path{stroke:#a8d9ff!important}
+.wire-mesh{stroke:#9f9aff;animation:nebulaMesh 3.8s ease-in-out infinite alternate}
+.road-grid{opacity:.2;bottom:0}
+.speed-lines{opacity:.12}
+.car-hud{color:#aaa6e6;text-shadow:0 0 12px #827bff44}
+.hud-dot{background:#9b9aff;box-shadow:0 0 12px #9b9aff}
+.car-spec b{color:#c1b5ff;text-shadow:0 0 22px #827bff77}
+.car-spec span{color:#a7a5c9}
+.vertical-note{color:#7771ad}
+.marquee{background:#0b0a1b;border-color:rgba(158,143,255,.17)}
+.marquee-track{color:#c4c0e4}.marquee i{color:#a99aff}
+.section-top{color:#a39fc5}
+.project-art{background:radial-gradient(ellipse at 50% 48%,#252052 0,#12152d 42%,#090a19 82%)}
+.water-drop{background:radial-gradient(circle at 28% 22%,#e6e0ff,#a99aff 17%,#484b9d 52%,#11152d 80%)}
+.water-orbit{border-color:#a99aff55}.orbit-2{border-color:#c6baff35}.water-label{color:#c5c2ef}
+.tech-tags span{border-color:#3b356b;color:#c9c5f0}
+.tool-row{border-color:rgba(157,145,255,.2)}
+.github-band{background:linear-gradient(115deg,#d4d0ff,#a9a7f5 58%,#b9d9ff);color:#111127}
+.github-copy .micro-label{color:#4f4a9a}.github-copy h2 i{color:#5551a8}.github-copy>p:not(.micro-label){color:#45466f}
+.light-button{background:#14132f}.light-button span{color:#c4baff}
+.mini-project{border-color:#2a2853;background:#0b0b1c}
+.mini-project-top{color:#aaa5d6}
+.cpu-art{background:radial-gradient(circle at 50% 50%,#34306d,#10152a 72%)}
+.cpu-chip{border-color:#aaa0ff;color:#e0ddff;background:#17183a;box-shadow:0 0 45px #827bff33,inset 0 0 30px #827bff1c}
+.cpu-chip span{color:#b9a8ff}
+.circuit-lines{background:repeating-linear-gradient(90deg,transparent 0 38px,#a69aff22 39px 40px),repeating-linear-gradient(0deg,transparent 0 38px,#a69aff1c 39px 40px)}
+.expense-art{background:radial-gradient(circle at 50% 50%,#202d61,#0b1022 75%)}
+.expense-screen{border-color:#aaa0ff66;background:#0b1029dd;box-shadow:0 0 45px #827bff22}
+.expense-screen b{color:#e0ddff}.expense-bars{border-color:#6562a8}
+.expense-bars em{background:linear-gradient(#c5baff,#5459a9)}
+.mini-project-info>span,.mini-project-info>a{color:#b9adff}
+@keyframes nebulaPulse{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes nebulaDrift{0%,100%{transform:translate3d(1%,5px,0)}50%{transform:translate3d(-2%,-9px,0)}}
+@keyframes nebulaCarTurn{
+  0%,100%{transform:perspective(1000px) rotateY(-10deg) rotateX(2deg) translateY(0) scale(.98)}
+  25%{transform:perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-7px) scale(1.01)}
+  50%{transform:perspective(1000px) rotateY(10deg) rotateX(-2deg) translateY(-2px) scale(1)}
+  75%{transform:perspective(1000px) rotateY(0deg) rotateX(1deg) translateY(-8px) scale(1.01)}
+}
+@keyframes nebulaMesh{from{opacity:.48;stroke-width:.8}to{opacity:.95;stroke-width:1.45}}
+@media(max-width:900px){.car-scene{right:-14%;width:70vw;opacity:.88}}
+@media(max-width:640px){
+  .car-scene{width:126vw;height:380px;right:-45%;top:64%;opacity:.7}
+  .car-track{top:34%;height:230px}
+  .hero-car.wireframe-car{animation:nebulaCarTurn 22s ease-in-out infinite!important}
+  .car-hud{font-size:6px}.car-spec{bottom:18%}
+}
+@media(prefers-reduced-motion:reduce){
+  .car-track,.hero-car.wireframe-car,.car-scene-glow,.wire-mesh{animation:none!important}
+}
