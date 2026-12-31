@@ -248,3 +248,40 @@ body{
 @media(prefers-reduced-motion:reduce){
   .car-track,.hero-car.wireframe-car,.car-scene-glow,.wire-mesh{animation:none!important}
 }
+
+
+/* NEBULA THEME — global palette overrides */
+:root{
+  --bg:#070716;
+  --panel:#101027;
+  --line:rgba(174,164,255,.19);
+  --white:#f0efff;
+  --muted:#aaa8cb;
+  --lime:#a99aff;
+  --mint:#83aaff;
+}
+body{background:#070716;color:#f0efff}
+.site-header{background:rgba(7,7,22,.88);border-bottom-color:rgba(174,164,255,.18)}
+.pointer-aura{background:radial-gradient(circle,rgba(139,119,255,.13),transparent 68%)}
+.scroll-progress{background:linear-gradient(90deg,#9b8cff,#65c9ff)}
+.hero{background-color:#070716}
+.hero-title em,.section-title i,.about-heading h2 i,.github-copy h2 i,.contact-title i{color:#b9a8ff}
+.hero-overline,.underlined-link span,.header-link span,.hero-footer b{color:#a99aff}
+.availability,.section-top,.toolkit-intro,.about-copy p:not(.lead-copy){color:#aaa8cb}
+.navigation a:hover,.header-link:hover{color:#b9a8ff}
+.explore-button{border-color:rgba(169,154,255,.55)}
+.explore-button b{color:#b9a8ff}
+.hero-car.wireframe-car{filter:drop-shadow(0 0 7px #a99aff) drop-shadow(0 0 24px #7770ff99) drop-shadow(0 0 48px #4b9dff55)}
+.wireframe-car>path{stroke:#a99aff!important}
+.wireframe-car>ellipse{fill:#a99aff!important;stroke:#c6bdff!important}
+.wireframe-car .car-wheel circle{stroke:#a99aff!important}
+.wireframe-car .car-wheel path{stroke:#9bcaff!important}
+.wire-mesh{stroke:#9e9aff!important}
+.car-hud,.car-spec span,.vertical-note{color:#b3afd9}
+.marquee{background:#0c0b20;border-color:rgba(174,164,255,.18)}
+.marquee-track{color:#d2cff0}
+.marquee i{color:#a99aff}
+.tool-row{border-color:rgba(169,154,255,.24)}
+.tool-row>span,.tool-row>b{color:#b9a8ff}
+.contact-section{background:#080819}
+.site-footer{border-color:rgba(169,154,255,.2);color:#aaa8cb}
