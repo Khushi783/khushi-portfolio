@@ -68,12 +68,12 @@ if (canvas && ctx && !window.matchMedia('(prefers-reduced-motion: reduce)').matc
       if (d < 130 && d > 0) { p.x += dx / d * .35; p.y += dy / d * .35; }
       const alpha = p.a * (.72 + Math.sin(time * .0007 + p.phase) * .28);
       ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(151, 231, 199, ${alpha})`; ctx.fill();
+      ctx.fillStyle = `rgba(178, 169, 255, ${alpha})`; ctx.fill();
       for (let j = i + 1; j < particles.length; j++) {
         const q = particles[j], distance = Math.hypot(p.x - q.x, p.y - q.y);
         if (distance < 105) {
           ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y);
-          ctx.strokeStyle = `rgba(117, 205, 174, ${.055 * (1 - distance / 105)})`;
+          ctx.strokeStyle = `rgba(126, 153, 255, ${.065 * (1 - distance / 105)})`;
           ctx.lineWidth = .6; ctx.stroke();
         }
       }
